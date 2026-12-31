@@ -9,8 +9,6 @@ export default function FunnelBuilder() {
   return (
     <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 ">
       <Profile
-        title=""
-        subtitle=""
         hot_title="Inbox on Facebook"
         hotlink="https://web.facebook.com/profile.php?id=61578108629540"
       />
@@ -20,7 +18,9 @@ export default function FunnelBuilder() {
         <img
           className="rounded-md shadow-lg w-full mb-6"
           src={mercyAyomideTestimony}
-          alt="Mercy Ayomide Landing Page Testimony"
+          width={720}
+          height={462}
+          alt="Client testimonial from Mercy Ayomide about their landing page"
         />
       </div>
 
@@ -46,13 +46,13 @@ export default function FunnelBuilder() {
       </section>
 
       <div className="my-10">
-        <h1 className="text-2xl sm:text-2xl text-center font-bold mb-4">
+        <h2 className="text-2xl sm:text-2xl text-center font-bold mb-4">
           What you need is a{" "}
           <span className="underline italic text-sky-500">
             high-converting, conversion-obsessed
           </span>{" "}
           sales or landing page.
-        </h1>
+        </h2>
       </div>
 
       <div className="space-y-6">
@@ -68,10 +68,10 @@ export default function FunnelBuilder() {
           This is where I come in.
         </Link>
 
-        <h2>
+        <p>
           Over the last few years, I’ve built premium funnels and landing pages
           for:
-        </h2>
+        </p>
         <ul className="list-disc pl-6">
           <li>
             6-figure <b>affiliate marketers</b> who needed pages that convert
@@ -101,18 +101,21 @@ export default function FunnelBuilder() {
         <img
           className="rounded-sm shadow-lg w-full mb-6"
           src={faithmanTestimony}
-          alt="Mercy Ayomide Landing Page Testimony"
+          width={601}
+          height={249}
+          loading="lazy"
+          alt="Client testimonial from Faithman about their landing page"
         />
       </div>
 
       <div className="my-10">
-        <h1 className="text-2xl sm:text-2xl text-center font-bold mb-4">
+        <h2 className="text-2xl sm:text-2xl text-center font-bold mb-4">
           If you’re ready for a{" "}
           <span className="underline italic text-sky-500">
             sales page or landing page
           </span>{" "}
           that:
-        </h1>
+        </h2>
 
         <ul>
           <li>✅ Grabs attention in 3 seconds</li>
@@ -137,12 +140,12 @@ export default function FunnelBuilder() {
        ***************************/}
       {/* 
       <article>
-        <h1 className="text-xl mb-4 font-medium">My recent projects</h1>
+        <h2 className="text-xl mb-4 font-medium">My recent projects</h2>
         <ul>
           {articles.map((article, index) => (
             <li key={index}>
               <Link to={article.link} className="block mb-4">
-                <h1>{article.title}</h1>
+                <h2>{article.title}</h2>
                 <p className="text-sm text-neutral-500">{article.date}</p>
               </Link>
             </li>
@@ -157,7 +160,10 @@ export default function FunnelBuilder() {
         <div>
           <img
             src="/abellmanuell.webp"
-            alt="Abel Emmanuel picture"
+            alt="Abel Emmanuel, sales and landing page builder"
+            width={501}
+            height={469}
+            loading="lazy"
             className="rounded-md"
           />
         </div>
@@ -224,7 +230,10 @@ export default function FunnelBuilder() {
         <img
           className="rounded-sm shadow-lg w-full mb-6"
           src={faithman2Testimony}
-          alt="Mercy Ayomide Landing Page Testimony"
+          width={609}
+          height={552}
+          loading="lazy"
+          alt="Client testimonial from Faithman about their landing page"
         />
       </div>
 

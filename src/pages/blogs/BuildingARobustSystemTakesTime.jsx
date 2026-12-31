@@ -1,5 +1,5 @@
 import SocialMedias from "../../components/SocialMedias";
-import zaidDashboard from "../../assets/zaid_dashboard.png";
+import zaidDashboard from "../../assets/zaid_dashboard.webp";
 import Profile from "../../components/Profile";
 import { Link } from "react-router";
 
@@ -37,16 +37,18 @@ export default function BuildingARobustSystemTakesTime() {
         <div className="h-[300px]">
           <img
             src={zaidDashboard}
+            width={1200}
+            height={641}
             alt="Zaid Dashboard"
             className="rounded-lg"
             title="Zaid Dashboard"
           />
-          <h4
+          <p
             title="Zaid Admin Dashboard"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Zaid Admin Dashboard
-          </h4>
+          </p>
         </div>
         <p>
           Sometime around early June 2025, I started building my fourth Software
@@ -76,7 +78,9 @@ export default function BuildingARobustSystemTakesTime() {
           Zaid is a digitalized record keeper. It is a tool to help churches
           manage members, events, and finances.
         </p>
-        <p className="font-bold">Here&apos;s a short story about my dad:</p>
+        <h2 className="font-bold">
+          Here&apos;s a short story about my dad:
+        </h2>
         <p>
           He was a Deacon (now elder) and a Men&apos;s Fellowship Treasurer of
           the church.

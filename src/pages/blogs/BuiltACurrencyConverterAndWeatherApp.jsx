@@ -1,7 +1,7 @@
 import SocialMedias from "../../components/SocialMedias";
 import Profile from "../../components/Profile";
-import currencyConverter from "../../assets/currency_converter.png";
-import weatherApp from "../../assets/weather_app.png";
+import currencyConverter from "../../assets/currency_converter.webp";
+import weatherApp from "../../assets/weather_app.webp";
 import playstoreConsole from "../../assets/playstore_console.png";
 
 export default function BuiltACurrencyConverterAndWeatherApp() {
@@ -15,21 +15,23 @@ export default function BuiltACurrencyConverterAndWeatherApp() {
       />
 
       <article className="mt-6 space-y-6">
-        <b className="block">Currency Converter App</b>
+        <h2 className="font-bold">Currency Converter App</h2>
 
         <div className="min-h-[250px]">
           <img
             src={currencyConverter}
+            width={1200}
+            height={675}
             alt="Currency Converter App"
             className="rounded-lg"
             title="Currency Converter App"
           />
-          <h4
+          <p
             title=" Currency Converter App"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Currency Converter App
-          </h4>
+          </p>
         </div>
 
         <p>My very first Flutter app is a Currency Converter.</p>
@@ -43,21 +45,24 @@ export default function BuiltACurrencyConverterAndWeatherApp() {
           will make Flutter Widgets easy-peasy.
         </p>
 
-        <b className="block">Weather App</b>
+        <h2 className="font-bold">Weather App</h2>
 
         <div className="min-h-[250px]">
           <img
             src={weatherApp}
+            width={1200}
+            height={675}
+            loading="lazy"
             alt="Weather App"
             className="rounded-lg"
             title="Weather App"
           />
-          <h4
+          <p
             title=" Weather App"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Weather App
-          </h4>
+          </p>
         </div>
 
         <p>I&apos;m gradually becoming a Flutter engineer.</p>
@@ -106,18 +111,21 @@ export default function BuiltACurrencyConverterAndWeatherApp() {
         <div className="min-h-[250px]">
           <img
             src={playstoreConsole}
+            width={1920}
+            height={959}
+            loading="lazy"
             alt="Google Play Store Console"
             className="rounded-lg"
             title="Google Play Store Console"
           />
-          <h4
+          <p
             title=" Google Play Store Console"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Google Play Store Console
-          </h4>
+          </p>
         </div>
-        <b className="block">Get Google Play Console.</b>
+        <h2 className="font-bold">Get Google Play Console.</h2>
 
         <p>Excited to share that I&apos;ve bought my Play Console.</p>
 

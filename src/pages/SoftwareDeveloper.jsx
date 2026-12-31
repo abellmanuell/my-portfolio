@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { articles } from "../lib/data.js";
+import { publishedArticles } from "../lib/data.js";
 import Profile from "../components/Profile.jsx";
 import SocialMedias from "../components/SocialMedias.jsx";
 
@@ -23,11 +23,7 @@ export default function SoftwareDeveloper() {
         </p>
 
         <p>
-          I&apos;m currently building{" "}
-          <Link to="https://" className="text-sky-500 underline">
-            Foodrive
-          </Link>
-          is a location-based food ordering and delivery platform designed for
+          I&apos;m currently building Foodrive, a location-based food ordering and delivery platform designed for
           today&apos;s busy professionals.
         </p>
 
@@ -70,12 +66,12 @@ export default function SoftwareDeveloper() {
        ***************************/}
 
       <article>
-        <h1 className="text-xl mb-4 font-medium">My recent article</h1>
+        <h2 className="text-xl mb-4 font-medium">My recent article</h2>
         <ul>
-          {articles.map((article, index) => (
+          {publishedArticles.map((article, index) => (
             <li key={index}>
               <Link to={article.link} className="block my-6">
-                <h1>{article.title}</h1>
+                <h3>{article.title}</h3>
                 <p className="text-sm text-neutral-500">{article.date}</p>
               </Link>
             </li>

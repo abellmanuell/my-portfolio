@@ -1,6 +1,6 @@
 import SocialMedias from "../../components/SocialMedias";
 import Profile from "../../components/Profile";
-import zaidIndividualRecordsFeat from "../../assets/zaid-individual-records-feat.png";
+import zaidIndividualRecordsFeat from "../../assets/zaid-individual-records-feat.webp";
 import isrealMessage from "../../assets/israel-message.png";
 import figmaDesignFromMartins from "../../assets/figma-design-from-martins.jpeg.jpeg";
 import iDesignMartinWork from "../../assets/i-design-martins-work.jpeg";
@@ -41,7 +41,7 @@ export default function HowBuildingInPublicHelpedMe() {
           new opportunities for me.
         </p>
 
-        <b className="block">Let me share a short story.</b>
+        <h2 className="font-bold">Let me share a short story.</h2>
 
         <p>
           Back in June, I was working on Zaid, a church management software.
@@ -50,16 +50,18 @@ export default function HowBuildingInPublicHelpedMe() {
         <div className="min-h-[200px]">
           <img
             src={zaidIndividualRecordsFeat}
+            width={1200}
+            height={580}
             alt="Zaid Individual Record Feature"
             className="rounded-lg"
             title="Zaid Individual Record Feature"
           />
-          <h4
+          <p
             title="Zaid Individual Record Feature"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Zaid Individual Record Feature
-          </h4>
+          </p>
         </div>
 
         <p>
@@ -81,16 +83,19 @@ export default function HowBuildingInPublicHelpedMe() {
         <div className="min-h-[200px]">
           <img
             src={isrealMessage}
+            width={492}
+            height={475}
+            loading="lazy"
             alt="Message from Israel on LinkedIn"
             className="rounded-lg"
             title="Message from Israel on LinkedIn"
           />
-          <h4
+          <p
             title="Message from Israel on LinkedIn"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Message from Israel on LinkedIn
-          </h4>
+          </p>
         </div>
 
         <p>
@@ -122,16 +127,19 @@ export default function HowBuildingInPublicHelpedMe() {
         <div className="min-h-[200px]">
           <img
             src={figmaDesignFromMartins}
+            width={1059}
+            height={600}
+            loading="lazy"
             alt="Figma Design from Martins"
             className="rounded-lg"
             title="Figma Design from Martins"
           />
-          <h4
+          <p
             title="Figma Design from Martins"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Figma Design from Martins
-          </h4>
+          </p>
         </div>
 
         <p>I design it.</p>
@@ -139,16 +147,19 @@ export default function HowBuildingInPublicHelpedMe() {
         <div className="min-h-[200px]">
           <img
             src={iDesignMartinWork}
+            width={1600}
+            height={885}
+            loading="lazy"
             alt="The Frontend Design I did."
             className="rounded-lg"
             title="The Frontend Design I did."
           />
-          <h4
+          <p
             title="The Frontend Design I did."
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             The Frontend Design I did.
-          </h4>
+          </p>
         </div>
 
         <p>
@@ -166,16 +177,19 @@ export default function HowBuildingInPublicHelpedMe() {
         <div>
           <img
             src={messageAfterMartinWork}
+            width={769}
+            height={480}
+            loading="lazy"
             alt="Message After Martins Work"
             className="rounded-lg"
             title="Message After Martins Work"
           />
-          <h4
+          <p
             title="Message After Martins Work"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Message After Martins Work
-          </h4>
+          </p>
         </div>
 
         <p>Watch OUT for my new updates.</p>

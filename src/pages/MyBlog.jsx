@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { articles } from "../lib/data.js";
+import { publishedArticles } from "../lib/data.js";
 import Profile from "../components/Profile.jsx";
 
 export default function MyBlog() {
@@ -17,16 +17,16 @@ export default function MyBlog() {
        ***************************/}
 
       <article>
-        <h1 className="text-xl mb-4 font-medium">All Blog post</h1>
+        <h2 className="text-xl mb-4 font-medium">All Blog post</h2>
         <ul className="space-y-6">
-          {articles.map((article, index) => (
+          {publishedArticles.map((article, index) => (
             <li key={index}>
               <Link
                 to={article.link}
                 className="block mb-4"
                 title={article.title}
               >
-                <h1 title={article.title}>{article.title}</h1>
+                <h3 title={article.title}>{article.title}</h3>
                 <p className="text-sm text-neutral-500">{article.date}</p>
               </Link>
             </li>

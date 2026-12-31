@@ -35,7 +35,7 @@ export default function PreparedEverythingBeforehand() {
           WhatsApp Settings page, and recently, the NIN Checker App.
         </p>
 
-        <b className="block">The NIN Checker App</b>
+        <h2 className="font-bold">The NIN Checker App</h2>
 
         <p>The NIN acronym, National Identification Number.</p>
 
@@ -79,7 +79,7 @@ export default function PreparedEverythingBeforehand() {
           from bad actors.
         </p>
 
-        <b className="block">Beforehand Preparation</b>
+        <h2 className="font-bold">Beforehand Preparation</h2>
 
         <p>
           Paau Market&apos;s strongest value proposition is safety, strong

@@ -1,7 +1,14 @@
 import SocialMedias from "../../components/SocialMedias";
 import Profile from "../../components/Profile";
-import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
-import { dracula } from "react-syntax-highlighter/dist/esm/styles/prism";
+import SyntaxHighlighter from "react-syntax-highlighter/dist/esm/prism-light";
+import dart from "react-syntax-highlighter/dist/esm/languages/prism/dart";
+import dracula from "react-syntax-highlighter/dist/esm/styles/prism/dracula";
+
+SyntaxHighlighter.registerLanguage("dart", dart);
+
+// Leaves out the default "language-dart" class: Prism would find it in the
+// prerendered page and rewrite the code block before React hydrates it.
+const codeTagProps = { style: dracula['code[class*="language-"]'] };
 
 export default function DartJourney() {
   const dartCode = `
@@ -95,7 +102,7 @@ void main() {
           typing differentiates it.
         </p>
 
-        <b className="block">Dart built-in data types are:</b>
+        <h2 className="font-bold">Dart built-in data types are:</h2>
 
         <div>
           <ul>
@@ -111,18 +118,22 @@ void main() {
           </ul>
         </div>
 
-        <b className="block">Variable Declaration</b>
+        <h2 className="font-bold">Variable Declaration</h2>
         <div>
-          <SyntaxHighlighter language="dart" style={dracula}>
+          <SyntaxHighlighter
+            language="dart"
+            style={dracula}
+            codeTagProps={codeTagProps}
+          >
             {dartCode}
           </SyntaxHighlighter>
         </div>
 
-        <b className="block">Dart and Flutter.</b>
+        <h2 className="font-bold">Dart and Flutter.</h2>
 
         <p>Dart is a standard programming language for Flutter.</p>
 
-        <b className="block">Why Am I Learning Dart.</b>
+        <h2 className="font-bold">Why Am I Learning Dart.</h2>
 
         <p>
           I&#39;m learning Dart to create a secure marketplace for students to

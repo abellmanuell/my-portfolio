@@ -2,7 +2,7 @@ import SocialMedias from "../../components/SocialMedias";
 import Profile from "../../components/Profile";
 
 import JosephAndIChatRoom from "../../assets/joseph-and-i-chatroom.png";
-import ClevaMobileAppRedesign from "../../assets/cleva-mobile-app-redesign.png";
+import ClevaMobileAppRedesign from "../../assets/cleva-mobile-app-redesign.webp";
 
 export default function HowIRedesignedTheInteractiveClevaMobileApp() {
   return (
@@ -29,16 +29,18 @@ export default function HowIRedesignedTheInteractiveClevaMobileApp() {
         <div className="min-h-[200px]">
           <img
             src={JosephAndIChatRoom}
+            width={495}
+            height={569}
             alt="Joseph and I Chatroom"
             className="rounded-lg"
             title="Joseph and I Chatroom"
           />
-          <h4
+          <p
             title="Joseph and I Chatroom"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Joseph and I Chatroom
-          </h4>
+          </p>
         </div>
 
         <p>
@@ -55,19 +57,22 @@ export default function HowIRedesignedTheInteractiveClevaMobileApp() {
         <div className="min-h-[200px]">
           <img
             src={ClevaMobileAppRedesign}
+            width={1200}
+            height={651}
+            loading="lazy"
             alt="Cleva Mobile App Redesign"
             className="rounded-lg"
             title="Cleva Mobile App Redesign"
           />
-          <h4
+          <p
             title="Cleva Mobile App Redesign"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Cleva Mobile App Redesign
-          </h4>
+          </p>
         </div>
 
-        <b className="block">This is how it goes:</b>
+        <h2 className="font-bold">This is how it goes:</h2>
 
         <p>- I opened the Figma file</p>
 
@@ -97,7 +102,7 @@ export default function HowIRedesignedTheInteractiveClevaMobileApp() {
           Kudos to Joseph Onaolapo; he redesigned it and shared the Figma file.
         </p>
 
-        <b className="block">Drive link (Android only):</b>
+        <h2 className="font-bold">Drive link (Android only):</h2>
 
         <p>
           <a

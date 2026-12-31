@@ -56,16 +56,18 @@ export default function RebuildingPaauMarketApp() {
         <div className="min-h-[500px]">
           <img
             src={burntIC}
-            alt="Burnt Integrated CIrcuit"
+            width={540}
+            height={960}
+            alt="Burnt Integrated Circuit"
             className="rounded-lg"
-            title="Abel Emmanuel at Founders Friday"
+            title="Burnt Integrated Circuit"
           />
-          <h4
-            title=" Burnt Integrated CIrcuit"
+          <p
+            title=" Burnt Integrated Circuit"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Burnt Integrated Circuit
-          </h4>
+          </p>
         </div>
 
         <p>
@@ -82,7 +84,7 @@ export default function RebuildingPaauMarketApp() {
           market.
         </p>
 
-        <b className="block">New HP Elitebook 840 G5.</b>
+        <h2 className="font-bold">New HP Elitebook 840 G5.</h2>
 
         <p>
           Due to the high price and scarcity. I asked for the price of the
@@ -93,36 +95,42 @@ export default function RebuildingPaauMarketApp() {
         <div className="min-h-[500px]">
           <img
             src={newHP1}
+            width={768}
+            height={1020}
+            loading="lazy"
             alt="HP Elitebook 850 G5"
             className="rounded-lg"
             title="HP Elitebook 850 G5"
           />
-          <h4
+          <p
             title="HP Elitebook 850 G5"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             HP Elitebook 850 G5
-          </h4>
+          </p>
         </div>
 
         <div className="min-h-[500px]">
           <img
             src={newHP2}
+            width={768}
+            height={1020}
+            loading="lazy"
             alt="HP Elitebook 850 G5"
             className="rounded-lg"
             title="HP Elitebook 850 G5"
           />
-          <h4
+          <p
             title="HP Elitebook 850 G5"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             HP Elitebook 850 G5
-          </h4>
+          </p>
         </div>
 
         <p>That&apos;s all for the IC and the new laptop.</p>
 
-        <b className="block">Rebuilding Paau Market.</b>
+        <h2 className="font-bold">Rebuilding Paau Market.</h2>
 
         <p>
           Three years ago, I found a common problem peculiar to the

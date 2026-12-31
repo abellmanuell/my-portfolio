@@ -1,8 +1,8 @@
 import SocialMedias from "../../components/SocialMedias";
 import Profile from "../../components/Profile";
-import gotFrontendJob from "../../assets/got-a-frontend-job.png";
+import gotFrontendJob from "../../assets/got-a-frontend-job.webp";
 import abellAtFounderFridays from "../../assets/abell-at-founder-fridays.jpeg";
-import zaidIndividualRecordsFeat from "../../assets/zaid-individual-records-feat.png";
+import zaidIndividualRecordsFeat from "../../assets/zaid-individual-records-feat.webp";
 
 export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
   return (
@@ -19,16 +19,18 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
         <div className="min-h-[200px]">
           <img
             src={gotFrontendJob}
-            alt="Got Frontend Develoer Job banner"
+            width={851}
+            height={315}
+            alt="Got Frontend Developer Job banner"
             className="rounded-lg"
-            title="Got Frontend Develoer Job"
+            title="Got Frontend Developer Job"
           />
-          <h4
-            title="Got Frontend Develoer Job"
+          <p
+            title="Got Frontend Developer Job"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
-            Got Frontend Develoer Job
-          </h4>
+            Got Frontend Developer Job
+          </p>
         </div>
 
         <p>I got a Frontend Developer job in two weeks of job hunting.</p>
@@ -67,7 +69,7 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
           available but only 1 person got back to me the second week. So, I got
           interviewed and the job.
         </p>
-        <b className="block">Founders Friday</b>
+        <h2 className="font-bold">Founders Friday</h2>
         <p>
           To put differently, this weekend I attended Founders Friday, the Fifth
           Editions hosted at Ministry of Communications Technology and Digital
@@ -83,16 +85,19 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
         <div className="min-h-[500px]">
           <img
             src={abellAtFounderFridays}
+            width={1280}
+            height={1706}
+            loading="lazy"
             alt="Abel Emmanuel at Founders Friday"
             className="rounded-lg"
             title="Abel Emmanuel at Founders Friday"
           />
-          <h4
+          <p
             title="Abel Emmanuel at Founders Friday"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Abel Emmanuel at Founders Friday
-          </h4>
+          </p>
         </div>
 
         <p>
@@ -109,7 +114,7 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
         </p>
         <p>Yeah, that’s all for Founders Friday.</p>
 
-        <b className="block">Thanks to Mrs. Abu-Aguye Nafisat</b>
+        <h2 className="font-bold">Thanks to Mrs. Abu-Aguye Nafisat</h2>
 
         <p>
           This article would not be complete without mentioning my mentor, and
@@ -121,7 +126,7 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
           <b>THANK YOU MA.</b>
         </p>
 
-        <b className="block">Building Zaid in public.</b>
+        <h2 className="font-bold">Building Zaid in public.</h2>
         <p>
           As much as I want churches to start using my software immediately and
           get feedback instantly. I never stop improving the software, adding
@@ -136,16 +141,19 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
         <div className="min-h-[200px]">
           <img
             src={zaidIndividualRecordsFeat}
+            width={1200}
+            height={580}
+            loading="lazy"
             alt="Zaid Individual Record feature"
             className="rounded-lg"
             title="Zaid Individual Record feature"
           />
-          <h4
+          <p
             title="Zaid Individual Record feature"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
             Zaid Individual Record feature
-          </h4>
+          </p>
         </div>
 
         <p>
