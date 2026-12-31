@@ -9,16 +9,16 @@ export default function Profile({ title, subtitle, hot_title, hotlink }) {
         to={hotlink}
         target="_blank"
         rel="noopener noreferrer"
-        className="block mb-10"
+        className="mx-auto mb-12 block w-fit"
       >
         <div className="flex justify-center items-center space-x-2">
           <Avatar className="h-[30px] w-[30px]" />
-          <section className="leading-3">
+          <section className="leading-tight">
             <div className="flex">
               <span>abellmanuell</span>
-              <ArrowUpRightIcon className="h-4 w-4 text-neutral-400" />
+              <ArrowUpRightIcon className="h-4 w-4 text-muted" />
             </div>
-            <p className="text-neutral-500 text-[10px]">{hot_title}</p>
+            <p className="text-xs text-muted">{hot_title}</p>
           </section>
         </div>
       </Link>
@@ -27,24 +27,22 @@ export default function Profile({ title, subtitle, hot_title, hotlink }) {
        * PROFILE SECTION
        ***************************/}
       <div className="mb-10">
-        <section className="bg-[#dc8a66] p-2 rounded-md relative h-[90px] mb-4">
-          <div className="w-[900px]">
-            <img
+        <section className="relative mb-14 h-24 rounded bg-clay">
+          <img
               src="/abellmanuell.webp"
               alt="Abel Emmanuel's profile picture."
               title="Abel Emmanuel's profile picture."
-              className="rounded-full object-cover h-[80px] w-[80px] absolute -top-4 left-2"
+              className="absolute -bottom-10 left-5 h-24 w-24 rounded-full border-4 border-white object-cover"
               width={501}
               height={469}
             />
-          </div>
         </section>
         {title && (
-          <h1 className="text-xl mt-2 font-medium" title={title}>
+          <h1 className="text-3xl font-semibold leading-tight tracking-tight" title={title}>
             {title}
           </h1>
         )}
-        {subtitle && <p className="text-neutral-500 text-sm">{subtitle}</p>}
+        {subtitle && <p className="mt-2 italic text-muted">{subtitle}</p>}
       </div>
     </>
   );

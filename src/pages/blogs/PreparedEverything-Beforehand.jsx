@@ -4,7 +4,7 @@ import { Link } from "react-router";
 
 export default function PreparedEverythingBeforehand() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 leading-8">
+    <section className="page">
       <Profile
         title="Prepared Everything Beforehand."
         subtitle="Sept 7, 2025"
@@ -12,7 +12,7 @@ export default function PreparedEverythingBeforehand() {
         hotlink="https://www.linkedin.com/in/abellmanuell/"
       />
 
-      <article className="mt-6 space-y-6">
+      <article className="prose-post space-y-5">
         <p>
           The headline <b>&quot;Prepared Everything Beforehand&quot;</b>{" "}
           doesn&apos;t have a hidden meaning..
@@ -35,7 +35,7 @@ export default function PreparedEverythingBeforehand() {
           WhatsApp Settings page, and recently, the NIN Checker App.
         </p>
 
-        <h2 className="font-bold">The NIN Checker App</h2>
+        <h2>The NIN Checker App</h2>
 
         <p>The NIN acronym, National Identification Number.</p>
 
@@ -79,7 +79,7 @@ export default function PreparedEverythingBeforehand() {
           from bad actors.
         </p>
 
-        <h2 className="font-bold">Beforehand Preparation</h2>
+        <h2>Beforehand Preparation</h2>
 
         <p>
           Paau Market&apos;s strongest value proposition is safety, strong
@@ -91,7 +91,7 @@ export default function PreparedEverythingBeforehand() {
           <Link
             to="https://web.dev/explore/progressive-web-apps"
             target="_blank"
-            className="underline text-sky-500"
+            className="link"
           >
             Progressive Web App (PWA)
           </Link>{" "}

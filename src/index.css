@@ -2,10 +2,74 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  font-family: "Poppins", sans-serif;
+@layer base {
+  html {
+    font-size: 17px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white text-ink leading-relaxed;
+    font-family: "Source Serif 4 Variable", Georgia, "Times New Roman", serif;
+    font-optical-sizing: auto;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  a:focus-visible {
+    @apply rounded-sm outline outline-2 outline-offset-4 outline-accent;
+  }
+
+  ::selection {
+    @apply bg-clay/30;
+  }
 }
 
-html {
-  font-size: 15px;
+@layer components {
+  /* The single reading column every page sits in. */
+  .page {
+    @apply mx-auto w-full max-w-[37rem] px-5 py-10 sm:py-16;
+  }
+
+  .link {
+    @apply text-accent underline decoration-accent/40 decoration-1 underline-offset-4 transition-colors hover:decoration-accent;
+  }
+
+  .section-title {
+    @apply mb-2 text-xl font-semibold leading-snug;
+  }
+
+  /* Blog post body */
+  .prose-post h2 {
+    @apply pt-4 text-xl font-semibold leading-snug;
+  }
+
+  .prose-post img {
+    @apply mx-auto max-h-[36rem] w-auto rounded border border-rule;
+  }
+
+  .caption {
+    @apply mt-3 text-center text-sm italic text-muted;
+  }
+
+  /* Funnel page */
+  .headline {
+    @apply mb-6 text-center text-3xl font-semibold leading-tight tracking-tight;
+  }
+
+  .headline span {
+    @apply italic text-accent;
+  }
+
+  .testimonial {
+    @apply w-full rounded border border-rule;
+  }
+
+  .button {
+    @apply block w-full rounded bg-accent px-6 py-5 text-center text-xl font-semibold text-white transition-colors hover:bg-ink;
+  }
 }

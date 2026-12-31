@@ -8,7 +8,7 @@ import messageAfterMartinWork from "../../assets/message-after-martin-work.png";
 
 export default function HowBuildingInPublicHelpedMe() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 leading-8">
+    <section className="page">
       <Profile
         title="How Building In Public Helped Me."
         subtitle="Sept 15, 2025"
@@ -16,7 +16,7 @@ export default function HowBuildingInPublicHelpedMe() {
         hotlink="https://www.linkedin.com/in/abellmanuell/"
       />
 
-      <article className="mt-6 space-y-6">
+      <article className="prose-post space-y-5">
         <p>Hello,</p>
 
         <p>
@@ -41,24 +41,23 @@ export default function HowBuildingInPublicHelpedMe() {
           new opportunities for me.
         </p>
 
-        <h2 className="font-bold">Let me share a short story.</h2>
+        <h2>Let me share a short story.</h2>
 
         <p>
           Back in June, I was working on Zaid, a church management software.
         </p>
 
-        <div className="min-h-[200px]">
+        <div className="py-3">
           <img
             src={zaidIndividualRecordsFeat}
             width={1200}
             height={580}
             alt="Zaid Individual Record Feature"
-            className="rounded-lg"
-            title="Zaid Individual Record Feature"
+                        title="Zaid Individual Record Feature"
           />
           <p
             title="Zaid Individual Record Feature"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Zaid Individual Record Feature
           </p>
@@ -80,19 +79,18 @@ export default function HowBuildingInPublicHelpedMe() {
           valuable.
         </p>
 
-        <div className="min-h-[200px]">
+        <div className="py-3">
           <img
             src={isrealMessage}
             width={492}
             height={475}
             loading="lazy"
             alt="Message from Israel on LinkedIn"
-            className="rounded-lg"
-            title="Message from Israel on LinkedIn"
+                        title="Message from Israel on LinkedIn"
           />
           <p
             title="Message from Israel on LinkedIn"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Message from Israel on LinkedIn
           </p>
@@ -124,19 +122,18 @@ export default function HowBuildingInPublicHelpedMe() {
 
         <p>He gave me a Figma file to design a landing page.</p>
 
-        <div className="min-h-[200px]">
+        <div className="py-3">
           <img
             src={figmaDesignFromMartins}
             width={1059}
             height={600}
             loading="lazy"
             alt="Figma Design from Martins"
-            className="rounded-lg"
-            title="Figma Design from Martins"
+                        title="Figma Design from Martins"
           />
           <p
             title="Figma Design from Martins"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Figma Design from Martins
           </p>
@@ -144,19 +141,18 @@ export default function HowBuildingInPublicHelpedMe() {
 
         <p>I design it.</p>
 
-        <div className="min-h-[200px]">
+        <div className="py-3">
           <img
             src={iDesignMartinWork}
             width={1600}
             height={885}
             loading="lazy"
             alt="The Frontend Design I did."
-            className="rounded-lg"
-            title="The Frontend Design I did."
+                        title="The Frontend Design I did."
           />
           <p
             title="The Frontend Design I did."
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             The Frontend Design I did.
           </p>
@@ -181,12 +177,11 @@ export default function HowBuildingInPublicHelpedMe() {
             height={480}
             loading="lazy"
             alt="Message After Martins Work"
-            className="rounded-lg"
-            title="Message After Martins Work"
+                        title="Message After Martins Work"
           />
           <p
             title="Message After Martins Work"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Message After Martins Work
           </p>

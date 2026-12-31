@@ -7,7 +7,7 @@ import faithman2Testimony from "../assets/faithman_2_testimony.jpg";
 
 export default function FunnelBuilder() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 ">
+    <section className="page">
       <Profile
         hot_title="Inbox on Facebook"
         hotlink="https://web.facebook.com/profile.php?id=61578108629540"
@@ -16,7 +16,7 @@ export default function FunnelBuilder() {
       {/* TESTIMONIAL */}
       <div className="mb-10">
         <img
-          className="rounded-md shadow-lg w-full mb-6"
+          className="testimonial"
           src={mercyAyomideTestimony}
           width={720}
           height={462}
@@ -25,9 +25,9 @@ export default function FunnelBuilder() {
       </div>
 
       <section>
-        <h1 className="text-2xl sm:text-2xl text-center font-bold mb-6">
+        <h1 className="headline">
           Your Sales Pages and Landing Pages Has One Job:{" "}
-          <span className="underline text-sky-500 italic">
+          <span>
             Convert and Sales.
           </span>
         </h1>
@@ -36,7 +36,7 @@ export default function FunnelBuilder() {
           or landing page — you have a fancy brochure.
         </p>
 
-        <ul className="mt-4 leading-8">
+        <ul className="mt-5 space-y-2">
           <li>💡 Great design isn’t enough.</li>
           <li>⚙️ Tech alone won’t save it.</li>
           <li>
@@ -46,9 +46,9 @@ export default function FunnelBuilder() {
       </section>
 
       <div className="my-10">
-        <h2 className="text-2xl sm:text-2xl text-center font-bold mb-4">
+        <h2 className="headline">
           What you need is a{" "}
-          <span className="underline italic text-sky-500">
+          <span>
             high-converting, conversion-obsessed
           </span>{" "}
           sales or landing page.
@@ -56,14 +56,14 @@ export default function FunnelBuilder() {
       </div>
 
       <div className="space-y-6">
-        <p className="underline">
+        <p className="text-lg italic">
           One that captures attention fast, builds trust instantly, and guides
           your visitor to one clear, powerful call to action.
         </p>
 
         <Link
           to="https://wa.link/y13c6l"
-          className="font-bold text-sky-500 block"
+          className="link block w-fit text-lg font-semibold"
         >
           This is where I come in.
         </Link>
@@ -89,7 +89,7 @@ export default function FunnelBuilder() {
 
         <p>
           Every page I build is backed by{" "}
-          <span className="underline">
+          <span className="font-semibold">
             conversion strategy, user psychology, persuasive copywriting, mobile
             responsiveness, and of course — clean, on-brand design.
           </span>
@@ -99,7 +99,7 @@ export default function FunnelBuilder() {
       {/* TESTIMONIAL */}
       <div className="my-10">
         <img
-          className="rounded-sm shadow-lg w-full mb-6"
+          className="testimonial"
           src={faithmanTestimony}
           width={601}
           height={249}
@@ -109,15 +109,15 @@ export default function FunnelBuilder() {
       </div>
 
       <div className="my-10">
-        <h2 className="text-2xl sm:text-2xl text-center font-bold mb-4">
+        <h2 className="headline">
           If you’re ready for a{" "}
-          <span className="underline italic text-sky-500">
+          <span>
             sales page or landing page
           </span>{" "}
           that:
         </h2>
 
-        <ul>
+        <ul className="space-y-2">
           <li>✅ Grabs attention in 3 seconds</li>
           <li>✅ Nurtures trust in under 60</li>
           <li>✅ And moves visitors to action with zero confusion...</li>
@@ -129,7 +129,7 @@ export default function FunnelBuilder() {
         <br />
         <Link
           to="https://wa.link/y13c6l"
-          className="bg-sky-900 p-6 w-full block text-center font-bold text-xl rounded-md shadow-md hover:bg-sky-800 transition-colors duration-300 text-sky-100"
+          className="button"
         >
           Message Me for Next Steps
         </Link>
@@ -164,7 +164,7 @@ export default function FunnelBuilder() {
             width={501}
             height={469}
             loading="lazy"
-            className="rounded-md"
+            className="w-full rounded"
           />
         </div>
         <p>
@@ -193,7 +193,7 @@ export default function FunnelBuilder() {
         <p>Book a spot today.</p>
 
         <p>
-          <Link to="https://wa.link/y13c6l" className="text-sky-500 underline">
+          <Link to="https://wa.link/y13c6l" className="link">
             Inbox Me
           </Link>{" "}
           on WhatsApp.
@@ -204,19 +204,21 @@ export default function FunnelBuilder() {
        * SOCIAL MEDIA LINKS
        ***************************/}
       <article>
-        <ul className="flex items-center justify-center my-6 space-x-2 ">
+        <ul className="flex items-center justify-center my-8 space-x-3">
           <li>
             <Link
-              className="text-sky-500"
+              className="link"
               to="https://web.facebook.com/profile.php?id=61578108629540"
             >
               Facebook
             </Link>
           </li>
-          <li>•</li>
+          <li aria-hidden="true" className="text-muted">
+            ·
+          </li>
           <li>
             <Link
-              className="text-sky-500"
+              className="link"
               to="https://www.linkedin.com/in/abellmanuell/"
             >
               LinkedIn
@@ -228,7 +230,7 @@ export default function FunnelBuilder() {
       {/* TESTIMONIAL */}
       <div className="my-10">
         <img
-          className="rounded-sm shadow-lg w-full mb-6"
+          className="testimonial"
           src={faithman2Testimony}
           width={609}
           height={552}
@@ -240,7 +242,7 @@ export default function FunnelBuilder() {
       <div className="space-y-6 my-10">
         <Link
           to="https://wa.link/y13c6l"
-          className="bg-sky-900 p-6 w-full block text-center font-bold text-xl rounded-md shadow-md hover:bg-sky-800 transition-colors duration-300 text-sky-100"
+          className="button"
         >
           Message Me for Next Steps
         </Link>

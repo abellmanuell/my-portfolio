@@ -25,11 +25,11 @@ export default function Layout() {
         <Outlet />
       </main>
       {pathname !== "/" && (
-        <nav aria-label="Site" className="px-2 pb-10 text-sm">
-          <ul className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+        <nav aria-label="Site" className="mx-auto max-w-[37rem] px-5 pb-12 text-sm">
+          <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 border-t border-rule pt-6">
             {links.map(([label, to]) => (
               <li key={to}>
-                <Link to={to} className="text-sky-500">
+                <Link to={to} className="text-muted transition-colors hover:text-accent">
                   {label}
                 </Link>
               </li>

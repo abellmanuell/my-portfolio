@@ -6,7 +6,7 @@ import zaidIndividualRecordsFeat from "../../assets/zaid-individual-records-feat
 
 export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 leading-8">
+    <section className="page">
       <Profile
         title="How I Got a Frontend Developer Job in Two Weeks."
         subtitle="Aug 10, 2025"
@@ -14,20 +14,19 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
         hotlink="https://www.linkedin.com/in/abellmanuell/"
       />
 
-      <article className="mt-6 space-y-6">
+      <article className="prose-post space-y-5">
         <p>Wheep!!</p>
-        <div className="min-h-[200px]">
+        <div className="py-3">
           <img
             src={gotFrontendJob}
             width={851}
             height={315}
             alt="Got Frontend Developer Job banner"
-            className="rounded-lg"
-            title="Got Frontend Developer Job"
+                        title="Got Frontend Developer Job"
           />
           <p
             title="Got Frontend Developer Job"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Got Frontend Developer Job
           </p>
@@ -69,7 +68,7 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
           available but only 1 person got back to me the second week. So, I got
           interviewed and the job.
         </p>
-        <h2 className="font-bold">Founders Friday</h2>
+        <h2>Founders Friday</h2>
         <p>
           To put differently, this weekend I attended Founders Friday, the Fifth
           Editions hosted at Ministry of Communications Technology and Digital
@@ -82,19 +81,18 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
           want to miss.
         </p>
 
-        <div className="min-h-[500px]">
+        <div className="py-3">
           <img
             src={abellAtFounderFridays}
             width={1280}
             height={1706}
             loading="lazy"
             alt="Abel Emmanuel at Founders Friday"
-            className="rounded-lg"
-            title="Abel Emmanuel at Founders Friday"
+                        title="Abel Emmanuel at Founders Friday"
           />
           <p
             title="Abel Emmanuel at Founders Friday"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Abel Emmanuel at Founders Friday
           </p>
@@ -114,7 +112,7 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
         </p>
         <p>Yeah, that’s all for Founders Friday.</p>
 
-        <h2 className="font-bold">Thanks to Mrs. Abu-Aguye Nafisat</h2>
+        <h2>Thanks to Mrs. Abu-Aguye Nafisat</h2>
 
         <p>
           This article would not be complete without mentioning my mentor, and
@@ -126,7 +124,7 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
           <b>THANK YOU MA.</b>
         </p>
 
-        <h2 className="font-bold">Building Zaid in public.</h2>
+        <h2>Building Zaid in public.</h2>
         <p>
           As much as I want churches to start using my software immediately and
           get feedback instantly. I never stop improving the software, adding
@@ -138,19 +136,18 @@ export default function HowIGotAFrontendDeveloperJobInTwoWeeks() {
           records of the member.
         </p>
 
-        <div className="min-h-[200px]">
+        <div className="py-3">
           <img
             src={zaidIndividualRecordsFeat}
             width={1200}
             height={580}
             loading="lazy"
             alt="Zaid Individual Record feature"
-            className="rounded-lg"
-            title="Zaid Individual Record feature"
+                        title="Zaid Individual Record feature"
           />
           <p
             title="Zaid Individual Record feature"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Zaid Individual Record feature
           </p>

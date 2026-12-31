@@ -5,7 +5,7 @@ import { Link } from "react-router";
 
 export default function BuildingARobustSystemTakesTime() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 leading-8">
+    <section className="page">
       <Profile
         title="Building a robust system takes time."
         subtitle="Aug 4, 2025"
@@ -13,7 +13,7 @@ export default function BuildingARobustSystemTakesTime() {
         hotlink="https://www.linkedin.com/in/abellmanuell/"
       />
 
-      <article className="mt-6 space-y-6">
+      <article className="prose-post space-y-5">
         <p>Building a robust system takes time.</p>
 
         <p>Ideas are built on ideas.</p>
@@ -23,7 +23,7 @@ export default function BuildingARobustSystemTakesTime() {
           <Link
             title="Zaid"
             to="https://www.zaid.rest"
-            className="underline text-sky-500 italic"
+            className="link"
           >
             Zaid.
           </Link>
@@ -34,18 +34,17 @@ export default function BuildingARobustSystemTakesTime() {
         </p>
         <p>Fancy comes later.</p>
 
-        <div className="h-[300px]">
+        <div className="py-3">
           <img
             src={zaidDashboard}
             width={1200}
             height={641}
             alt="Zaid Dashboard"
-            className="rounded-lg"
-            title="Zaid Dashboard"
+                        title="Zaid Dashboard"
           />
           <p
             title="Zaid Admin Dashboard"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Zaid Admin Dashboard
           </p>
@@ -78,7 +77,7 @@ export default function BuildingARobustSystemTakesTime() {
           Zaid is a digitalized record keeper. It is a tool to help churches
           manage members, events, and finances.
         </p>
-        <h2 className="font-bold">
+        <h2>
           Here&apos;s a short story about my dad:
         </h2>
         <p>

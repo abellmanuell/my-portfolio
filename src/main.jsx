@@ -2,9 +2,8 @@ import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import "./index.css";
 import { createBrowserRouter, RouterProvider } from "react-router";
-// Supports weights 100-900
-// import "@fontsource-variable/roboto";
-import "@fontsource/poppins";
+import "@fontsource-variable/source-serif-4/opsz.css";
+import "@fontsource-variable/source-serif-4/opsz-italic.css";
 import { routes } from "./routes";
 
 const root = document.getElementById("root");

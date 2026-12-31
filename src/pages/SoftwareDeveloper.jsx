@@ -1,11 +1,11 @@
 import { Link } from "react-router";
-import { publishedArticles } from "../lib/data.js";
+import ArticleList from "../components/ArticleList.jsx";
 import Profile from "../components/Profile.jsx";
 import SocialMedias from "../components/SocialMedias.jsx";
 
 export default function SoftwareDeveloper() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 ">
+    <section className="page">
       <Profile
         title="Abel Emmanuel"
         subtitle="Software Developer"
@@ -16,7 +16,7 @@ export default function SoftwareDeveloper() {
       {/**************************
        * A QUICK INTRODUCTION
        ***************************/}
-      <article className="mt-6 space-y-6">
+      <article className="space-y-5">
         <p>
           I&apos;m Abel Emmanuel, a 20-year old Mobile & Web App Developer,
           indie-hacker, open source contributor, and sales funnel builder.
@@ -32,7 +32,7 @@ export default function SoftwareDeveloper() {
           I&apos;m also the founder of{" "}
           <Link
             to="https://paaumarket.com.ng/"
-            className="text-sky-500 underline"
+            className="link"
           >
             Paau Market
           </Link>
@@ -43,13 +43,13 @@ export default function SoftwareDeveloper() {
 
         <p>
           And, I also build{" "}
-          <Link to="http://fab3.rest/" className="text-sky-500 underline">
+          <Link to="http://fab3.rest/" className="link">
             Fab3
           </Link>
           , Zaid, and{" "}
           <Link
             to="https://github.com/abellmanuell/digit-data"
-            className="text-sky-500 underline"
+            className="link"
           >
             Digit
           </Link>
@@ -67,17 +67,8 @@ export default function SoftwareDeveloper() {
        ***************************/}
 
       <article>
-        <h2 className="text-xl mb-4 font-medium">My recent article</h2>
-        <ul>
-          {publishedArticles.map((article, index) => (
-            <li key={index}>
-              <Link to={article.link} className="block my-6">
-                <h3>{article.title}</h3>
-                <p className="text-sm text-neutral-500">{article.date}</p>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <h2 className="section-title">My recent article</h2>
+        <ArticleList />
       </article>
     </section>
   );

@@ -6,7 +6,7 @@ import playstoreConsole from "../../assets/playstore_console.png";
 
 export default function BuiltACurrencyConverterAndWeatherApp() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 leading-8">
+    <section className="page">
       <Profile
         title="Built a Currency Converter and Weather App."
         subtitle="Aug 31, 2025"
@@ -14,21 +14,20 @@ export default function BuiltACurrencyConverterAndWeatherApp() {
         hotlink="https://www.linkedin.com/in/abellmanuell/"
       />
 
-      <article className="mt-6 space-y-6">
-        <h2 className="font-bold">Currency Converter App</h2>
+      <article className="prose-post space-y-5">
+        <h2>Currency Converter App</h2>
 
-        <div className="min-h-[250px]">
+        <div className="py-3">
           <img
             src={currencyConverter}
             width={1200}
             height={675}
             alt="Currency Converter App"
-            className="rounded-lg"
-            title="Currency Converter App"
+                        title="Currency Converter App"
           />
           <p
             title=" Currency Converter App"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Currency Converter App
           </p>
@@ -45,21 +44,20 @@ export default function BuiltACurrencyConverterAndWeatherApp() {
           will make Flutter Widgets easy-peasy.
         </p>
 
-        <h2 className="font-bold">Weather App</h2>
+        <h2>Weather App</h2>
 
-        <div className="min-h-[250px]">
+        <div className="py-3">
           <img
             src={weatherApp}
             width={1200}
             height={675}
             loading="lazy"
             alt="Weather App"
-            className="rounded-lg"
-            title="Weather App"
+                        title="Weather App"
           />
           <p
             title=" Weather App"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Weather App
           </p>
@@ -108,24 +106,23 @@ export default function BuiltACurrencyConverterAndWeatherApp() {
           that way.
         </p>
 
-        <div className="min-h-[250px]">
+        <div className="py-3">
           <img
             src={playstoreConsole}
             width={1920}
             height={959}
             loading="lazy"
             alt="Google Play Store Console"
-            className="rounded-lg"
-            title="Google Play Store Console"
+                        title="Google Play Store Console"
           />
           <p
             title=" Google Play Store Console"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Google Play Store Console
           </p>
         </div>
-        <h2 className="font-bold">Get Google Play Console.</h2>
+        <h2>Get Google Play Console.</h2>
 
         <p>Excited to share that I&apos;ve bought my Play Console.</p>
 

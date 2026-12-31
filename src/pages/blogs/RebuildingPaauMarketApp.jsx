@@ -7,7 +7,7 @@ import { Link } from "react-router";
 
 export default function RebuildingPaauMarketApp() {
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 leading-8">
+    <section className="page">
       <Profile
         title="Rebuilding Paau Market App."
         subtitle="Aug 18, 2025"
@@ -15,7 +15,7 @@ export default function RebuildingPaauMarketApp() {
         hotlink="https://www.linkedin.com/in/abellmanuell/"
       />
 
-      <article className="mt-6 space-y-6">
+      <article className="prose-post space-y-5">
         <p>
           The post was supposed to be written, vetted, and published yesterday,
           Sunday, August 17th, 2025.
@@ -53,18 +53,17 @@ export default function RebuildingPaauMarketApp() {
           down to the motherboard of the laptop, which can not be replaced.
         </p>
 
-        <div className="min-h-[500px]">
+        <div className="py-3">
           <img
             src={burntIC}
             width={540}
             height={960}
             alt="Burnt Integrated Circuit"
-            className="rounded-lg"
-            title="Burnt Integrated Circuit"
+                        title="Burnt Integrated Circuit"
           />
           <p
             title=" Burnt Integrated Circuit"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             Burnt Integrated Circuit
           </p>
@@ -84,7 +83,7 @@ export default function RebuildingPaauMarketApp() {
           market.
         </p>
 
-        <h2 className="font-bold">New HP Elitebook 840 G5.</h2>
+        <h2>New HP Elitebook 840 G5.</h2>
 
         <p>
           Due to the high price and scarcity. I asked for the price of the
@@ -92,37 +91,35 @@ export default function RebuildingPaauMarketApp() {
           Elitebook 840 G5, Core i5 VPro, 7th Gen, 16GB RAM, and 256GB SSD.
         </p>
 
-        <div className="min-h-[500px]">
+        <div className="py-3">
           <img
             src={newHP1}
             width={768}
             height={1020}
             loading="lazy"
             alt="HP Elitebook 840 G5"
-            className="rounded-lg"
-            title="HP Elitebook 840 G5"
+                        title="HP Elitebook 840 G5"
           />
           <p
             title="HP Elitebook 840 G5"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             HP Elitebook 840 G5
           </p>
         </div>
 
-        <div className="min-h-[500px]">
+        <div className="py-3">
           <img
             src={newHP2}
             width={768}
             height={1020}
             loading="lazy"
             alt="HP Elitebook 840 G5"
-            className="rounded-lg"
-            title="HP Elitebook 840 G5"
+                        title="HP Elitebook 840 G5"
           />
           <p
             title="HP Elitebook 840 G5"
-            className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
+            className="caption"
           >
             HP Elitebook 840 G5
           </p>
@@ -130,7 +127,7 @@ export default function RebuildingPaauMarketApp() {
 
         <p>That&apos;s all for the IC and the new laptop.</p>
 
-        <h2 className="font-bold">Rebuilding Paau Market.</h2>
+        <h2>Rebuilding Paau Market.</h2>
 
         <p>
           Three years ago, I found a common problem peculiar to the
@@ -178,7 +175,7 @@ export default function RebuildingPaauMarketApp() {
           Visit{" "}
           <Link
             to="https://www.paaumarket.com.ng"
-            className="underline text-sky-500"
+            className="link"
           >
             Paau Market
           </Link>{" "}

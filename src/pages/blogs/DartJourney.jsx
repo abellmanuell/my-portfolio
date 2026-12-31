@@ -2,13 +2,13 @@ import SocialMedias from "../../components/SocialMedias";
 import Profile from "../../components/Profile";
 import SyntaxHighlighter from "react-syntax-highlighter/dist/esm/prism-light";
 import dart from "react-syntax-highlighter/dist/esm/languages/prism/dart";
-import dracula from "react-syntax-highlighter/dist/esm/styles/prism/dracula";
+import oneLight from "react-syntax-highlighter/dist/esm/styles/prism/one-light";
 
 SyntaxHighlighter.registerLanguage("dart", dart);
 
 // Leaves out the default "language-dart" class: Prism would find it in the
 // prerendered page and rewrite the code block before React hydrates it.
-const codeTagProps = { style: dracula['code[class*="language-"]'] };
+const codeTagProps = { style: oneLight['code[class*="language-"]'] };
 
 export default function DartJourney() {
   const dartCode = `
@@ -61,7 +61,7 @@ void main() {
 }
   `;
   return (
-    <section className="sm:w-2/6 m-auto px-2 py-10 sm:py-20 leading-8">
+    <section className="page">
       <Profile
         title="Dart Journey"
         subtitle="Aug 24, 2025"
@@ -69,7 +69,7 @@ void main() {
         hotlink="https://www.linkedin.com/in/abellmanuell/"
       />
 
-      <article className="mt-6 space-y-6">
+      <article className="prose-post space-y-5">
         <p>
           Functional programming and object-oriented programming concepts can be
           best understood by typed languages, or the Dart programming language.
@@ -102,7 +102,7 @@ void main() {
           typing differentiates it.
         </p>
 
-        <h2 className="font-bold">Dart built-in data types are:</h2>
+        <h2>Dart built-in data types are:</h2>
 
         <div>
           <ul>
@@ -118,22 +118,23 @@ void main() {
           </ul>
         </div>
 
-        <h2 className="font-bold">Variable Declaration</h2>
+        <h2>Variable Declaration</h2>
         <div>
           <SyntaxHighlighter
             language="dart"
-            style={dracula}
+            style={oneLight}
+            customStyle={{ fontSize: "0.85rem", borderRadius: 4 }}
             codeTagProps={codeTagProps}
           >
             {dartCode}
           </SyntaxHighlighter>
         </div>
 
-        <h2 className="font-bold">Dart and Flutter.</h2>
+        <h2>Dart and Flutter.</h2>
 
         <p>Dart is a standard programming language for Flutter.</p>
 
-        <h2 className="font-bold">Why Am I Learning Dart.</h2>
+        <h2>Why Am I Learning Dart.</h2>
 
         <p>
           I&#39;m learning Dart to create a secure marketplace for students to
