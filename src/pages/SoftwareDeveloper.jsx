@@ -23,8 +23,9 @@ export default function SoftwareDeveloper() {
         </p>
 
         <p>
-          I&apos;m currently building Foodrive, a location-based food ordering and delivery platform designed for
-          today&apos;s busy professionals.
+          I&apos;m the founder of Foodrive, a location-based food ordering and
+          delivery platform designed for today&apos;s busy professionals.
+          I&apos;m currently building it.
         </p>
 
         <p>

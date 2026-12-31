@@ -14,7 +14,7 @@ const person = {
   alternateName: "abellmanuell",
   url: abs("/"),
   image: abs("/abel-emmanuel.jpg"),
-  jobTitle: "Software Developer",
+  jobTitle: ["Software Developer", "Founder of Foodrive"],
   nationality: { "@type": "Country", name: "Nigeria" },
   knowsAbout: [
     "Web development",
@@ -66,7 +66,7 @@ const staticPages = [
     path: "/software-developer",
     title: "Mobile & Web App Developer in Nigeria | Abel Emmanuel",
     description:
-      "Abel Emmanuel builds mobile and web apps with React, Flutter and JavaScript. Founder of Paau Market, and maker of Foodrive, Zaid, Fab3 and Digit.",
+      "Abel Emmanuel builds mobile and web apps with React, Flutter and JavaScript. Founder of Foodrive and Paau Market, and maker of Zaid, Fab3 and Digit.",
     ogType: "profile",
     schema: [
       {
