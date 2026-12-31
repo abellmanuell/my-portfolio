@@ -27,8 +27,23 @@ export default function SoftwareDeveloper() {
           <Link to="https://myfoodrive.com" className="link">
             Foodrive
           </Link>
-          , a location-based food ordering and delivery platform designed for
-          today&apos;s busy professionals. I&apos;m currently building it.
+          , a food ordering and delivery platform that connects customers in
+          Minna, Niger State with local kitchens and riders. It&apos;s live on
+          the web, the{" "}
+          <Link
+            to="https://apps.apple.com/ng/app/foodrive-food-delivery/id6829922756"
+            className="link"
+          >
+            App Store
+          </Link>{" "}
+          and{" "}
+          <Link
+            to="https://play.google.com/store/apps/details?id=com.foodrive.app.customer"
+            className="link"
+          >
+            Google Play
+          </Link>
+          .
         </p>
 
         <p>
