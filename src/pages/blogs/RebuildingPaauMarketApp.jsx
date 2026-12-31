@@ -98,15 +98,15 @@ export default function RebuildingPaauMarketApp() {
             width={768}
             height={1020}
             loading="lazy"
-            alt="HP Elitebook 850 G5"
+            alt="HP Elitebook 840 G5"
             className="rounded-lg"
-            title="HP Elitebook 850 G5"
+            title="HP Elitebook 840 G5"
           />
           <p
-            title="HP Elitebook 850 G5"
+            title="HP Elitebook 840 G5"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
-            HP Elitebook 850 G5
+            HP Elitebook 840 G5
           </p>
         </div>
 
@@ -116,15 +116,15 @@ export default function RebuildingPaauMarketApp() {
             width={768}
             height={1020}
             loading="lazy"
-            alt="HP Elitebook 850 G5"
+            alt="HP Elitebook 840 G5"
             className="rounded-lg"
-            title="HP Elitebook 850 G5"
+            title="HP Elitebook 840 G5"
           />
           <p
-            title="HP Elitebook 850 G5"
+            title="HP Elitebook 840 G5"
             className="text-neutral-500 text-xs text-center mt-2 mb-10 italic"
           >
-            HP Elitebook 850 G5
+            HP Elitebook 840 G5
           </p>
         </div>
 

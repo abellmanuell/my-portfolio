@@ -47,7 +47,7 @@ export default function SoftwareDeveloper() {
           </Link>
           , Zaid, and{" "}
           <Link
-            to="https://www.digit.abellmanuell.com.ng/"
+            to="https://github.com/abellmanuell/digit-data"
             className="text-sky-500 underline"
           >
             Digit
